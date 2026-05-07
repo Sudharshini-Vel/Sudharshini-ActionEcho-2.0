@@ -1,0 +1,8 @@
+{
+  "name": "ActionEcho: Gesture-to-Speech",
+  "description": "An academic showcase of ActionEcho, a system that transforms live sign language hand gestures into expressive, AI-synthesized speech.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
